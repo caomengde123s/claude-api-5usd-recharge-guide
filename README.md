@@ -18,6 +18,10 @@
 
 这篇文章写给的不是普通 Claude Pro 用户，而是做 **Claude API / Anthropic API 官 Key、API 额度、AI 工具交付、商家技术服务** 的人。
 
+如果您是想订阅 Claude Pro / Claude Max / Claude 会员，而不是购买 Claude API credits，请查看我之前发布的 Claude 订阅会员付款文章：
+
+[Claude Pro 支付失败与就一卡订阅指南](https://github.com/caomengde123s/claude-pro-payment-guide)
+
 我们不建议共享账号访问，也不建议把账号、密码、API Key 当成不透明商品乱卖。更稳的方式是：账号和平台使用由你自己负责，付款环节使用一张适配 Claude API 付款场景的一卡商务卡来完成绑定、扣款记录、续费管理和账单处理。
 
 开卡入口：
